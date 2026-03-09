@@ -23,4 +23,22 @@ dist-ssr
 *.sln
 *.sw?
 
+# Node modules
+node_modules
+backend/node_modules
+
+# Environment files
+.env
+backend/.env
+
+# Logs
+*.log
+
+# Build output
+dist
+build
+
+# OS files
+.DS_Store
+
 
