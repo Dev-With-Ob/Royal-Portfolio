@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+ 
+   background-color: black;
+  
+}
+.petals {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 50;
+}
+
+
+.petals span {
+  position: absolute;
+  top: -20vh;
+  left: calc(-5vw + var(--l));
+  width: 6px;
+  height: 9px;
+  background: #8b0000;
+  border-radius: 60% 40% 60% 0;
+  opacity: 0.85;
+  animation: fall linear infinite;
+  animation-duration: calc(7s + var(--d));
+  animation-delay: var(--delay); 
+}
+
+@keyframes fall {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  30% {
+    transform: translate(30px, 35vh) rotate(150deg);
+  }
+  60% {
+    transform: translate(60px, 70vh) rotate(320deg);
+  }
+  100% {
+    transform: translate(90px, 110vh) rotate(540deg);
+  }
+}
+
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 0, 0, 0.4); /* royal red transparent */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 0, 0, 0.7);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 0, 0, 0.4) transparent;
+}
+
+
